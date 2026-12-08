@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f8f8fc">
+    <meta name="description" content="Practise extended exam answers and see exactly where you pick up marks.">
+    <title>Practice room · Markwise</title>
+    <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="./styles.css">
+    <script src="./js/config.js"></script>
+    <script type="module" src="./js/app.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <aside class="sidebar">
+      <a class="brand" href="#practice" aria-label="Markwise practice room">
+        <span class="brand-icon" data-icon="logo"></span>
+        <span><strong>Markwise<span class="brand-period">.</span></strong><small>Mark scheme tutor</small></span>
+      </a>
+      <nav class="navigation" aria-label="Main navigation">
+        <span class="nav-label">WORKSPACE</span>
+        <a href="#practice" data-nav="practice"><span data-icon="practice"></span>Practice</a>
+        <a href="#questions" data-nav="questions"><span data-icon="library"></span>Question bank</a>
+        <a href="#progress" data-nav="progress"><span data-icon="chart"></span>My progress</a>
+      </nav>
+      <div class="sidebar-bottom">
+        <button class="help-button" type="button" data-action="help"><span data-icon="help"></span>How it works</button>
+        <div class="local-note"><span data-icon="device"></span><span>Progress saved on this device</span></div>
+      </div>
+    </aside>
+
+    <div class="workspace">
+      <header class="topbar">
+        <div class="breadcrumbs"><span>Workspace</span><span class="breadcrumb-divider" data-icon="chevron"></span><strong id="breadcrumb">Practice</strong></div>
+        <span class="mode-pill" id="mode-pill"><span></span><span id="mode-label">Demo mode</span></span>
+      </header>
+      <main id="main" class="main" tabindex="-1">
+        <div id="view"><p class="loading">Loading practice questions…</p></div>
+      </main>
+    </div>
+    <dialog class="dialog" id="dialog" aria-labelledby="dialog-title"></dialog>
+    <p class="sr-only" role="status" id="live"></p>
+  </body>
+</html>
